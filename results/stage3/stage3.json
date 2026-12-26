@@ -1,0 +1,118 @@
+{
+  "label": "SIMULATED: ray-traced primary, GEANT4 scatter, no quantum noise",
+  "settings": {
+    "kvp": 125.0,
+    "projections": 360,
+    "detector_pixel_mm": 1.0,
+    "voxel_mm": 1.0,
+    "scatter_pixel_mm": 10.0
+  },
+  "water_cylinder": {
+    "scatter_to_primary_centre": 0.6118088151984783,
+    "scatter_to_primary_centre_standard_error": 0.011060608893272993,
+    "scatter_fraction_centre": 0.3795790229147866,
+    "scatter_percent_of_open_beam_centre": 1.2761033138207625,
+    "centre_hu": {
+      "without_scatter": -0.0466587170958519,
+      "with_scatter": -183.67471313476562
+    },
+    "mean_hu": {
+      "without_scatter": -0.21081900596618652,
+      "with_scatter": -108.00005340576172
+    },
+    "cupping_percent": {
+      "without_scatter": -0.07931515585622213,
+      "with_scatter": 14.636697661256083
+    },
+    "rms_error_hu": 116.14912414550781
+  },
+  "primary_check": {
+    "geant4_over_ray_tracing_behind_the_phantom": 1.0061199758828938,
+    "standard_error": 0.00024220351299569424,
+    "chi2_per_pixel": 0.9873714738746956,
+    "chi2_per_pixel_if_the_phantom_were_mirrored": 29.69630825026162
+  },
+  "insert_phantom": {
+    "lowest_ratio_at": {
+      "angle_deg": 210.0,
+      "rod_nearest_the_middle": "lung"
+    },
+    "highest_ratio_at": {
+      "angle_deg": 90.0,
+      "rod_nearest_the_middle": "bone"
+    },
+    "scatter_to_primary_centre_lowest_and_highest_angle": [
+      0.47995883820119484,
+      0.9702351328119089
+    ],
+    "scatter_to_primary_highest_pixel": 1.2956675392483168,
+    "hu_without_scatter": {
+      "bone": 1466.0335693359375,
+      "fat": -78.34165954589844,
+      "lung": -740.02734375,
+      "water between the rods": 0.3917999863624573,
+      "water in the centre": -1.4383158683776855
+    },
+    "hu_with_scatter": {
+      "bone": 775.6908569335938,
+      "fat": -173.8136444091797,
+      "lung": -657.4847412109375,
+      "water between the rods": -118.65985107421875,
+      "water in the centre": -186.08909606933594
+    },
+    "contrast_to_water_hu": {
+      "fat": {
+        "without_scatter": -78.7334595322609,
+        "with_scatter": -55.15379333496094
+      },
+      "lung": {
+        "without_scatter": -740.4191437363625,
+        "with_scatter": -538.8248901367188
+      },
+      "bone": {
+        "without_scatter": 1465.641769349575,
+        "with_scatter": 894.3507080078125
+      }
+    },
+    "rms_error_hu": 148.82728576660156
+  },
+  "shortcut": {
+    "angles": 16,
+    "photons": 48000000,
+    "denser_angles": 36,
+    "denser_photons": 360000000,
+    "smoothing_mm": 25.0,
+    "limit_hu": 5.0,
+    "rms_change_hu": {
+      "scatter_left_in": 1.814896583557129,
+      "scatter_removed": 3.4685444831848145
+    },
+    "local_change_hu": {
+      "scatter_left_in": {
+        "largest_voxel": 8.285354614257812,
+        "percentile_99": 5.4948248863220215
+      },
+      "scatter_removed": {
+        "largest_voxel": 20.022510528564453,
+        "percentile_99": 12.51196575164795
+      }
+    },
+    "noise_of_denser_simulation_hu": {
+      "scatter_left_in": 0.7904988527297974,
+      "scatter_removed": 1.4422835111618042
+    },
+    "passed": true
+  },
+  "smoothing_check": {
+    "smoothing_mm": 25.0,
+    "compared_with_mm": 10.0,
+    "rms_change_without_noise_hu": {
+      "scatter_left_in": 1.8282945156097412,
+      "scatter_removed": 2.1178455352783203
+    },
+    "together_with_shortcut_hu": {
+      "scatter_left_in": 2.576142551338337,
+      "scatter_removed": 4.0639968680020075
+    }
+  }
+}

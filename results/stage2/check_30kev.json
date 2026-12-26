@@ -1,0 +1,46 @@
+{
+  "label": "SIMULATED (GEANT4 through GATE 10)",
+  "nist_cm2_per_g": 0.3756,
+  "rows": [
+    {
+      "case": "same list, new seeds",
+      "physics_list": "G4EmStandardPhysics_option4",
+      "water_cm": 10.0,
+      "photons": 1000000,
+      "geant4_cm2_per_g": 0.3771131266730664,
+      "difference_percent": 0.40285587674824264,
+      "difference_1sigma_percent": 0.17342298985121832
+    },
+    {
+      "case": "same list, 5 cm of water",
+      "physics_list": "G4EmStandardPhysics_option4",
+      "water_cm": 5.0,
+      "photons": 1000000,
+      "geant4_cm2_per_g": 0.37785285108405975,
+      "difference_percent": 0.5998006081096241,
+      "difference_1sigma_percent": 0.12617112256076393
+    },
+    {
+      "case": "Livermore list",
+      "physics_list": "G4EmLivermorePhysics",
+      "water_cm": 10.0,
+      "photons": 1000000,
+      "geant4_cm2_per_g": 0.37816967437525717,
+      "difference_percent": 0.684151857097226,
+      "difference_1sigma_percent": 0.17436315349260093
+    },
+    {
+      "case": "Penelope list",
+      "physics_list": "G4EmPenelopePhysics",
+      "water_cm": 10.0,
+      "photons": 1000000,
+      "geant4_cm2_per_g": 0.37782791353785505,
+      "difference_percent": 0.5931612188112556,
+      "difference_1sigma_percent": 0.17405850846419044
+    }
+  ],
+  "percent_of_detector_signal_up_to_35_kev": {
+    "open beam": 1.9138402803669754,
+    "behind 20 cm of water": 0.10635092822175532
+  }
+}

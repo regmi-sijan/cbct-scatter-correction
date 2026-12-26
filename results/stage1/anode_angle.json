@@ -1,0 +1,42 @@
+{
+  "label": "SIMULATED, no scatter, no noise",
+  "assumed_angle_deg": 14.0,
+  "water_mm": 200.0,
+  "rows": [
+    {
+      "anode_angle_deg": 8,
+      "mean_energy_kev": 65.18028350763458,
+      "water_error_hu": -4.490196704864502
+    },
+    {
+      "anode_angle_deg": 10,
+      "mean_energy_kev": 64.85508811276677,
+      "water_error_hu": -2.6271939277648926
+    },
+    {
+      "anode_angle_deg": 12,
+      "mean_energy_kev": 64.60878542585807,
+      "water_error_hu": -1.1805295944213867
+    },
+    {
+      "anode_angle_deg": 14,
+      "mean_energy_kev": 64.41250282054074,
+      "water_error_hu": 0.0
+    },
+    {
+      "anode_angle_deg": 16,
+      "mean_energy_kev": 64.25015744060033,
+      "water_error_hu": 0.998377799987793
+    },
+    {
+      "anode_angle_deg": 18,
+      "mean_energy_kev": 64.11204578051864,
+      "water_error_hu": 1.8652677536010742
+    },
+    {
+      "anode_angle_deg": 20,
+      "mean_energy_kev": 63.99195293254343,
+      "water_error_hu": 2.6334524154663086
+    }
+  ]
+}

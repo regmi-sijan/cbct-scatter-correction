@@ -1,0 +1,26 @@
+{
+ "label": "SIMULATED",
+ "numbers_compared": 4828,
+ "largest_difference": 0.0,
+ "place_of_largest_difference": "/summary/methods/none/rms_hu/mean",
+ "mean_rms_hu_published_and_repeated": {
+  "none": [
+   170.72,
+   170.72
+  ],
+  "constant": [
+   34.29,
+   34.29
+  ],
+  "kernel": [
+   23.39,
+   23.39
+  ],
+  "network": [
+   11.15,
+   11.15
+  ]
+ },
+ "main_table_repeated": true,
+ "system": "Linux x86_64, Python 3.13.18"
+}

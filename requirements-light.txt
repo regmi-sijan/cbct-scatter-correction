@@ -1,0 +1,9 @@
+# Light install: everything except GATE (GEANT4) and PyTorch.
+# These versions passed the checks on 24 and 25 December 2026 with Python 3.13.
+itk-rtk==3.0.0
+spekpy==2.5.4
+xraydb==4.6.2
+numpy>=2.0
+scipy
+matplotlib
+pytest

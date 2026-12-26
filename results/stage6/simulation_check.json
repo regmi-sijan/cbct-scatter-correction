@@ -1,0 +1,59 @@
+{
+ "label": "SIMULATED",
+ "phantoms": {
+  "small": {
+   "mean_geant4_over_ray_tracing": 1.0003546476364136,
+   "spread_of_difference_over_noise": 1.0088871397544543
+  },
+  "large": {
+   "mean_geant4_over_ray_tracing": 1.0150084495544434,
+   "spread_of_difference_over_noise": 1.0601907594823934
+  },
+  "shifted": {
+   "mean_geant4_over_ray_tracing": 1.000412940979004,
+   "spread_of_difference_over_noise": 1.0170144394571756
+  },
+  "skull": {
+   "mean_geant4_over_ray_tracing": 0.999967098236084,
+   "spread_of_difference_over_noise": 1.025864838646184
+  },
+  "chest": {
+   "mean_geant4_over_ray_tracing": 0.9990150928497314,
+   "spread_of_difference_over_noise": 1.0151880831821136
+  }
+ },
+ "large_phantom_outer_columns_percent_of_open_beam": {
+  "geant4": [
+   62.171852111816406,
+   18.45329475402832,
+   10.076655387878418,
+   10.062455177307129,
+   18.341236114501953,
+   62.09183883666992
+  ],
+  "ray_tracing_2.5_mm": [
+   60.60828399658203,
+   18.175024032592773,
+   9.909608840942383,
+   9.909608840942383,
+   18.175024032592773,
+   60.60828399658203
+  ],
+  "ray_tracing_1.0_mm": [
+   61.697242736816406,
+   18.2142391204834,
+   9.918373107910156,
+   9.91837215423584,
+   18.214237213134766,
+   61.697242736816406
+  ],
+  "ray_tracing_0.5_mm": [
+   62.253517150878906,
+   18.21990966796875,
+   9.919635772705078,
+   9.919634819030762,
+   18.21990966796875,
+   62.25352478027344
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+  "label": "SIMULATED, no scatter, no noise",
+  "settings": {
+    "energy_keV": 60.0,
+    "kvp": 125.0,
+    "projections": 360,
+    "detector_pixel_mm": 1.0,
+    "voxel_mm": 1.0
+  },
+  "one_energy": {
+    "bone": {
+      "true_per_mm": 0.06044654398635019,
+      "reconstructed_per_mm": 0.060447774827480316,
+      "spread_in_region_per_mm": 0.00014020534581504762,
+      "error_percent": 0.002036247316983264,
+      "limit_percent": 2.0,
+      "passed": true
+    },
+    "fat": {
+      "true_per_mm": 0.018750896706738577,
+      "reconstructed_per_mm": 0.018748600035905838,
+      "spread_in_region_per_mm": 0.0003732237673830241,
+      "error_percent": -0.012248325339625499,
+      "limit_percent": 2.0,
+      "passed": true
+    },
+    "lung": {
+      "true_per_mm": 0.005337964540618722,
+      "reconstructed_per_mm": 0.005338368937373161,
+      "spread_in_region_per_mm": 0.0003491579263936728,
+      "error_percent": 0.00757586063679927,
+      "limit_percent": 2.0,
+      "passed": true
+    },
+    "water": {
+      "true_per_mm": 0.020587403334179227,
+      "reconstructed_per_mm": 0.020591754466295242,
+      "spread_in_region_per_mm": 0.0002668770030140877,
+      "error_percent": 0.02113492432915809,
+      "limit_percent": 1.0,
+      "passed": true
+    }
+  },
+  "passed": true,
+  "spectrum": {
+    "cupping_percent_uncorrected": 2.5076019763946533,
+    "cupping_percent_water_corrected": -0.07933171838521957,
+    "water_error_percent_corrected": -0.02108975437536964,
+    "insert_phantom_hu_corrected": {
+      "bone": 1466.0319777340308,
+      "fat": -78.34157199576619,
+      "lung": -740.0273941058424,
+      "water": -0.06577565679832809
+    },
+    "insert_hu_at_60kev": {
+      "bone": 1936.0936396479285,
+      "fat": -89.20535521794926,
+      "lung": -740.7169591049577,
+      "water": 0.0
+    }
+  },
+  "seconds": {
+    "one_energy": 30.3,
+    "total": 109.3
+  }
+}

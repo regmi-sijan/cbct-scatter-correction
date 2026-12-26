@@ -1,0 +1,5 @@
+# Full install: the light install, GATE and PyTorch. Use Python 3.13.
+# The first GATE run also downloads the GEANT4 data (about 2.2 GB on disk).
+-r requirements-light.txt
+opengate==10.1.2
+torch==2.16.0

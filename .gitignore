@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Simulation output that is large or temporary
+results/**/tmp/
+*.mhd
+*.raw
+*.root
+data/
+example_output/
+my_results/
+
+# Computer files
+.DS_Store

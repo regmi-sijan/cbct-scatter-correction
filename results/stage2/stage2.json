@@ -1,0 +1,151 @@
+{
+  "label": "SIMULATED (GEANT4 through GATE 10)",
+  "physics_list": "G4EmStandardPhysics_option4",
+  "versions": {
+    "opengate": "10.1.2",
+    "opengate-core": "10.1.2"
+  },
+  "water_cm": 10.0,
+  "runs_per_energy": 4,
+  "passed": true,
+  "largest_difference_percent": 0.7192312264273637,
+  "chi2_statistical_errors_only": 22.79744607992052,
+  "number_of_energies": 7,
+  "rows": [
+    {
+      "energy_kev": 30,
+      "photons": 1000000,
+      "counts": {
+        "unscattered": 22754,
+        "small": 22758,
+        "wide": 52789
+      },
+      "nist_cm2_per_g": 0.3756,
+      "geant4_cm2_per_g": 0.3783014324864612,
+      "statistical_error_cm2_per_g": 0.0006553496530819815,
+      "statistical_error_percent": 0.17323477967676884,
+      "error_from_spread_of_runs_percent": 0.10052539065224149,
+      "difference_percent": 0.7192312264273637,
+      "difference_1sigma_percent": 0.17448073830723682,
+      "all_photons_small_detector_cm2_per_g": 0.378283854704732,
+      "all_photons_wide_detector_cm2_per_g": 0.29414524433076583,
+      "passed": true
+    },
+    {
+      "energy_kev": 40,
+      "photons": 1000000,
+      "counts": {
+        "unscattered": 68626,
+        "small": 68641,
+        "wide": 170338
+      },
+      "nist_cm2_per_g": 0.2683,
+      "geant4_cm2_per_g": 0.26790838073096135,
+      "statistical_error_cm2_per_g": 0.00036839838028383196,
+      "statistical_error_percent": 0.13750909145831633,
+      "error_from_spread_of_runs_percent": 0.09703056239638912,
+      "difference_percent": -0.1459632012816403,
+      "difference_1sigma_percent": 0.13730837878637048,
+      "all_photons_small_detector_cm2_per_g": 0.2678865255143985,
+      "all_photons_wide_detector_cm2_per_g": 0.17699705805615665,
+      "passed": true
+    },
+    {
+      "energy_kev": 50,
+      "photons": 1000000,
+      "counts": {
+        "unscattered": 103763,
+        "small": 103786,
+        "wide": 271016
+      },
+      "nist_cm2_per_g": 0.2269,
+      "geant4_cm2_per_g": 0.22656458265160503,
+      "statistical_error_cm2_per_g": 0.00029389363119539525,
+      "statistical_error_percent": 0.12971737583862525,
+      "error_from_spread_of_runs_percent": 0.14436051834468286,
+      "difference_percent": -0.1478260680453758,
+      "difference_1sigma_percent": 0.12952561974235138,
+      "all_photons_small_detector_cm2_per_g": 0.2265424192105919,
+      "all_photons_wide_detector_cm2_per_g": 0.13055774192548575,
+      "passed": true
+    },
+    {
+      "energy_kev": 60,
+      "photons": 1000000,
+      "counts": {
+        "unscattered": 127827,
+        "small": 127856,
+        "wide": 341664
+      },
+      "nist_cm2_per_g": 0.2059,
+      "geant4_cm2_per_g": 0.20570774917469267,
+      "statistical_error_cm2_per_g": 0.00026121013327597305,
+      "statistical_error_percent": 0.1269811829277011,
+      "error_from_spread_of_runs_percent": 0.12807203851706672,
+      "difference_percent": -0.09337096906620879,
+      "difference_1sigma_percent": 0.12686261936666976,
+      "all_photons_small_detector_cm2_per_g": 0.20568506483500298,
+      "all_photons_wide_detector_cm2_per_g": 0.10739274809862451,
+      "passed": true
+    },
+    {
+      "energy_kev": 80,
+      "photons": 1000000,
+      "counts": {
+        "unscattered": 159441,
+        "small": 159471,
+        "wide": 427016
+      },
+      "nist_cm2_per_g": 0.1837,
+      "geant4_cm2_per_g": 0.1836081331145435,
+      "statistical_error_cm2_per_g": 0.00022960645666611555,
+      "statistical_error_percent": 0.1250524433592907,
+      "error_from_spread_of_runs_percent": 0.12404468330372027,
+      "difference_percent": -0.05000919186527453,
+      "difference_1sigma_percent": 0.12498990564295893,
+      "all_photons_small_detector_cm2_per_g": 0.18358931914699855,
+      "all_photons_wide_detector_cm2_per_g": 0.08509337957295274,
+      "passed": true
+    },
+    {
+      "energy_kev": 100,
+      "photons": 1000000,
+      "counts": {
+        "unscattered": 182014,
+        "small": 182059,
+        "wide": 478814
+      },
+      "nist_cm2_per_g": 0.1707,
+      "geant4_cm2_per_g": 0.17036716717868466,
+      "statistical_error_cm2_per_g": 0.00021199252045169076,
+      "statistical_error_percent": 0.1244327319414477,
+      "error_from_spread_of_runs_percent": 0.1159426626850449,
+      "difference_percent": -0.19498114898378605,
+      "difference_1sigma_percent": 0.12419011157099634,
+      "all_photons_small_detector_cm2_per_g": 0.17034244686147954,
+      "all_photons_wide_detector_cm2_per_g": 0.07364430659597107,
+      "passed": true
+    },
+    {
+      "energy_kev": 150,
+      "photons": 1000000,
+      "counts": {
+        "unscattered": 222206,
+        "small": 222250,
+        "wide": 550557
+      },
+      "nist_cm2_per_g": 0.1505,
+      "geant4_cm2_per_g": 0.1504150399440904,
+      "statistical_error_cm2_per_g": 0.00018709164930542064,
+      "statistical_error_percent": 0.12438360510688494,
+      "error_from_spread_of_runs_percent": 0.07084477059525715,
+      "difference_percent": -0.056451864391759976,
+      "difference_1sigma_percent": 0.12431338824280441,
+      "all_photons_small_detector_cm2_per_g": 0.1503952404588123,
+      "all_photons_wide_detector_cm2_per_g": 0.059682478594519715,
+      "passed": true
+    }
+  ],
+  "seconds": 66.7,
+  "workers": 2
+}

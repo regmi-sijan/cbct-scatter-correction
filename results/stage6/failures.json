@@ -1,0 +1,123 @@
+{
+ "label": "SIMULATED. Added after the Stage 6 results were known.",
+ "phantoms": [
+  {
+   "name": "unlike_small",
+   "estimate_over_truth": {
+    "constant": 0.6296861096658845,
+    "kernel": 0.7240160498517212,
+    "network": 0.9520548913963113,
+    "each_network": [
+     0.9736975085405529,
+     0.9572069180287708,
+     0.9522919218895374,
+     0.9780424928784336,
+     0.8990356156442615
+    ]
+   },
+   "true_scatter_percent_of_open_beam": 1.5612773084647598,
+   "highest_scatter_to_primary": 0.30583774965339144,
+   "highest_scatter_to_primary_in_the_middle": 0.30583774965339144,
+   "lowest_signal_percent_of_open_beam": 6.812921698889703
+  },
+  {
+   "name": "unlike_large",
+   "estimate_over_truth": {
+    "constant": 1.1743977606838445,
+    "kernel": 1.16047193472791,
+    "network": 1.1803960772109487,
+    "each_network": [
+     1.186938890440116,
+     1.1443064490627084,
+     1.1761701191153286,
+     1.1747735360173874,
+     1.2197913914192031
+    ]
+   },
+   "true_scatter_percent_of_open_beam": 0.8371223680674731,
+   "highest_scatter_to_primary": 2.9127352739893837,
+   "highest_scatter_to_primary_in_the_middle": 2.9127352739893837,
+   "lowest_signal_percent_of_open_beam": 1.0712560442123946
+  },
+  {
+   "name": "unlike_shifted",
+   "estimate_over_truth": {
+    "constant": 0.715644059349655,
+    "kernel": 0.8514140606742838,
+    "network": 0.9504283085862915,
+    "each_network": [
+     0.9584076165625605,
+     0.9629691935486732,
+     0.940558865773341,
+     0.9358736333989652,
+     0.954332233647917
+    ]
+   },
+   "true_scatter_percent_of_open_beam": 1.373748054822404,
+   "highest_scatter_to_primary": 0.9870132064919561,
+   "highest_scatter_to_primary_in_the_middle": 0.9870132064919561,
+   "lowest_signal_percent_of_open_beam": 2.6708253694991497
+  },
+  {
+   "name": "unlike_skull",
+   "estimate_over_truth": {
+    "constant": 0.9843986195387221,
+    "kernel": 0.9367704274298877,
+    "network": 1.1046929786539885,
+    "each_network": [
+     1.0719504373360584,
+     1.0939395908774268,
+     1.1269033499079644,
+     1.1470906067324587,
+     1.0835809084160346
+    ]
+   },
+   "true_scatter_percent_of_open_beam": 0.9986956655195979,
+   "highest_scatter_to_primary": 0.49765660148706525,
+   "highest_scatter_to_primary_in_the_middle": 0.49765660148706525,
+   "lowest_signal_percent_of_open_beam": 3.014612596426535
+  },
+  {
+   "name": "unlike_chest",
+   "estimate_over_truth": {
+    "constant": 0.6621074446901892,
+    "kernel": 0.9168607620617131,
+    "network": 0.7976573610388007,
+    "each_network": [
+     0.792551676031343,
+     0.8479348750315678,
+     0.8092379049425182,
+     0.7766294471740042,
+     0.7619329020145702
+    ]
+   },
+   "true_scatter_percent_of_open_beam": 1.4848264316629345,
+   "highest_scatter_to_primary": 3.189959969782069,
+   "highest_scatter_to_primary_in_the_middle": 3.189959969782069,
+   "lowest_signal_percent_of_open_beam": 1.801228239259623
+  },
+  {
+   "name": "extra03",
+   "estimate_over_truth": {
+    "constant": 1.052134501127802,
+    "kernel": 1.0541809489160459,
+    "network": 1.0647089068695217,
+    "each_network": [
+     1.0537851805445848,
+     1.053269593871339,
+     1.0687138692525235,
+     1.06880112668635,
+     1.0789747639928113
+    ]
+   },
+   "true_scatter_percent_of_open_beam": 0.9344001488621264,
+   "highest_scatter_to_primary": 3.473333233097997,
+   "highest_scatter_to_primary_in_the_middle": 3.473333233097997,
+   "lowest_signal_percent_of_open_beam": 1.1788775055337581
+  }
+ ],
+ "training_phantoms_lowest_signal_percent": {
+  "lowest": 1.209926351731067,
+  "highest": 3.350586942893538
+ }
+}

@@ -1,0 +1,122 @@
+% Technical note, 2 pages. tests/test_documents.py checks the numbers (in digits) in the text and tables against results/ and the settings in the code.
+% Build: pdflatex technical_note.tex (twice). The picture is made by scripts/stage7_summary_figure.py.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2cm,top=1.7cm,bottom=1.7cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage[font=small,labelfont=bf,skip=4pt]{caption}
+\usepackage[compact]{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\titleformat*{\section}{\large\bfseries}
+\titlespacing*{\section}{0pt}{7pt}{2pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.2em}
+\setlength{\textfloatsep}{8pt}
+\setlength{\intextsep}{6pt}
+\hypersetup{pdftitle={Scatter correction in simulated cone-beam CT},pdfauthor={Sijan Regmi}}
+\pagestyle{empty}
+
+\begin{document}
+{\Large\bfseries Scatter correction in simulated cone-beam CT:\\ a constant, a kernel and a small neural network\par}
+\vspace{3pt}
+Sijan Regmi \quad 25 December 2026 \quad Code and data: repository \texttt{cbct-scatter-correction}\\ \textbf{Technical note. All results are simulated.} Made with the help of an AI assistant (Claude).
+
+\section*{Summary}
+In cone-beam CT (CBCT), scattered photons add a false signal~\cite{siewerdsen}. In 10 simulated test phantoms, scatter causes a root-mean-square (RMS) error of 171~HU, without counting quantum noise. Subtracting a constant leaves 34~HU, a kernel method 23~HU and a small neural network 11~HU. But on 5 phantoms that look different from the training set, the network lost to a simpler method 3 times. No correction improved the contrast-to-noise ratio.
+
+\section*{Method}
+\textbf{Scan.} 125~kVp spectrum from SpekPy~\cite{spekpy}, 100~cm from source to axis, 150~cm to an ideal $40\times30$~cm detector, 360 projections over a full turn. The distances are those of a Varian TrueBeam~\cite{eldib}. There is no grid and no bow-tie filter. The primary comes from exact ray tracing, the scatter from GEANT4 through GATE~10~\cite{gate}: 16 angles with 3~million photons each on 1~cm pixels, then smoothed and interpolated. Quantum noise follows a thorax protocol with 270~mAs~\cite{arsenault}. Images are made with FDK~\cite{fdk} in RTK~\cite{rtk}.
+
+\textbf{Reference.} The scatter-free scan with the same water beam-hardening correction.
+
+\textbf{Phantoms.} Water cylinders, 16 to 24~cm wide, with 2 to 5 rods of bone, fat or lung: 16 for training, 3 for validation, 10 for testing. Five more test phantoms each break one habit of the training set.
+
+\textbf{Corrections.} Each one estimates the scatter in every projection and subtracts it, but never more than 90\% of the signal~\cite{wang}. The settings were fitted without the test phantoms.
+\begin{itemize}
+\item \emph{Constant:} 0.98\% of the open beam everywhere.
+\item \emph{Kernel}, after Ohnesorge~\cite{ohnesorge}: $0.317\,G*[-I\ln I]$, where $I$ is the signal divided by the open beam and $G$ is a normalised Gaussian with a standard deviation of 250~mm.
+\item \emph{Network:} a U-Net~\cite{unet} with 118,625 weights that predicts the scatter from $-\ln I$. The idea is not new~\cite{maier,nomura}. All network results are the mean of 5 trained networks.
+\end{itemize}
+
+\textbf{Checks before the comparison.} Without scatter, the reconstruction is within 0.03\% of the input attenuation. GEANT4 agrees with NIST attenuation in water within 0.8\% from 30 to 150~keV. Using 16 instead of 36 angles changes the image by 3.5~HU (RMS); the limit was 5~HU, and single voxels change by up to 20~HU. The rules of the final comparison were written down before the run.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.9\textwidth]{summary.png}
+\caption{Simulated images without quantum noise. Top: the first test phantom. Bottom: a chest-like phantom, where the network fails. Network images: first of 5 networks. Numbers: mean of all 5.}
+\end{figure}
+
+\section*{Results}
+\textbf{Damage by scatter.} In a plain water cylinder of 20~cm, 38\% of the signal behind the middle is scatter, because the primary there is weak. The centre then reads 184~HU too low.
+
+\begin{table}[!ht]
+\centering\small
+\begin{tabular}{lccccc}
+\toprule
+& RMS error & Largest error & Uniformity & CNR, \% of a & RMS error with \\
+Method & (HU) & of a voxel (HU) & error (HU) & scatter-free scan & quantum noise (HU) \\
+\midrule
+No correction & 171 & 989 & 100 & 85 & 171 \\
+Constant & 34 & 237 & 19 & 77 & 42 \\
+Kernel & 23 & 221 & 18 & 76 & 33 \\
+Network & 11 & 170 & 7 & 75 & 26 \\
+\bottomrule
+\end{tabular}
+\caption{Mean of 10 phantoms with 3 scans each; the voxel column gives the single worst voxel. Only the last column has quantum noise in the image. Uniformity error: water near the edge minus water in the middle, without its sign. CNR: contrast-to-noise ratio of the rods, where the noise is the quantum noise.}
+\end{table}
+
+\textbf{10 test phantoms from the training recipe (Table 1).} The network has a lower RMS error than the kernel on all 10 phantoms. The mean gain is 12.2~HU (95\% interval 8.3 to 16.2, from 10 phantoms). The corrections bring the contrast back, but the noise rises as well. So the CNR does not improve. In theory even perfect scatter removal cannot improve it~\cite{ruehrnschopf}.
+
+\begin{table}[!ht]
+\centering\small
+\begin{tabular}{llcccc}
+\toprule
+Phantom & What is different & No correction & Constant & Kernel & Network \\
+\midrule
+Small & 12 cm wide & 84 & 33 & 25 & \textbf{5} \\
+Shifted & 3 cm off centre & 138 & 47 & 25 & \textbf{10} \\
+Large & 26 cm wide & 192 & 87 & \textbf{82} & 86 \\
+Skull & ring of bone & 118 & \textbf{5} & 14 & 18 \\
+Chest & two lungs, 8.4 cm wide & 173 & 75 & \textbf{22} & 54 \\
+\bottomrule
+\end{tabular}
+\caption{RMS error (HU, no quantum noise) for 5 phantoms unlike the training set, one scan each. Bold: best.}
+\end{table}
+
+\textbf{Where the network fails (Table 2).} On the skull and chest phantoms, all 5 networks are worse than the kernel. Behind the middle, the network finds 80\% of the true scatter in the chest and 110\% in the skull. On the large phantom it loses only narrowly, and all methods are poor. The reasons are not proven. On one of the 10 test phantoms, with three thick bone rods, it also loses narrowly to the constant.
+
+\section*{Limits}
+Everything is simulated, with an ideal detector and simple cylinders smaller than a pelvis. Nothing was tested on measured data. There is one phantom of each unlike kind, so the test shows that the network can fail, not how often. The lesson: a good average on similar test objects does not show that a network is safe on new ones.
+
+\section*{References (each entry links to its DOI)}
+{\small\renewcommand{\section}[2]{}% no second heading
+\vspace{-10pt}\begin{minipage}[t]{0.49\textwidth}\raggedright
+\begin{thebibliography}{99}\setcounter{enumiv}{0}
+\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{siewerdsen} \href{https://doi.org/10.1118/1.1339879}{Siewerdsen and Jaffray, Med. Phys. 28 (2001) 220}
+\bibitem{spekpy} \href{https://doi.org/10.1002/mp.14945}{Poludniowski et al., Med. Phys. 48 (2021) 3630}
+\bibitem{eldib} \href{https://doi.org/10.1088/2057-1976/acfb8a}{Eldib et al., Biomed. Phys. Eng. Expr. 9 (2023) 065011}
+\bibitem{gate} \href{https://doi.org/10.1088/1361-6560/ae237b}{Sarrut et al., Phys. Med. Biol. 71 (2026) 015042}
+\bibitem{arsenault} \href{https://doi.org/10.1002/acm2.70060}{Arsenault et al., J. Appl. Clin. Med. Phys. 26 (2025) e70060}
+\bibitem{fdk} \href{https://doi.org/10.1364/JOSAA.1.000612}{Feldkamp et al., J. Opt. Soc. Am. A 1 (1984) 612}
+\bibitem{rtk} \href{https://doi.org/10.1088/1742-6596/489/1/012079}{Rit et al., J. Phys. Conf. Ser. 489 (2014) 012079}
+\end{thebibliography}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}\raggedright
+\begin{thebibliography}{99}\setcounter{enumiv}{7}
+\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{wang} \href{https://doi.org/10.1002/mp.12849}{Wang et al., Med. Phys. 45 (2018) 1914}
+\bibitem{ohnesorge} \href{https://doi.org/10.1007/s003300050710}{Ohnesorge et al., Eur. Radiol. 9 (1999) 563}
+\bibitem{unet} \href{https://doi.org/10.1007/978-3-319-24574-4_28}{Ronneberger et al., Lect. Notes Comput. Sci. (2015) 234}
+\bibitem{maier} \href{https://doi.org/10.1002/mp.13274}{Maier et al., Med. Phys. 46 (2019) 238}
+\bibitem{nomura} \href{https://doi.org/10.1002/mp.13583}{Nomura et al., Med. Phys. 46 (2019) 3142}
+\bibitem{ruehrnschopf} \href{https://doi.org/10.1118/1.3599033}{Rührnschopf and Klingenbeck, Med. Phys. 38 (2011) 4296}
+\end{thebibliography}
+\end{minipage}}
+\end{document}

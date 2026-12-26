@@ -1,0 +1,631 @@
+{
+  "label": "SIMULATED: ray-traced primary, GEANT4 scatter, no quantum noise",
+  "settings": {
+    "constant": {
+      "level_of_open_beam": 0.009831146344767974,
+      "train_line_error": 0.05101168917738463,
+      "validation_line_error": 0.04758940366045419
+    },
+    "kernel": {
+      "width_mm": 250,
+      "factor": 0.31733500065176157,
+      "train_line_error": 0.0344798984671324,
+      "validation_line_error": 0.034142436258926816,
+      "tried": [
+        {
+          "width_mm": 20,
+          "factor": 0.09758555727696178,
+          "train_line_error": 0.08991858008540486,
+          "validation_line_error": 0.08962285825972424
+        },
+        {
+          "width_mm": 30,
+          "factor": 0.09612318795535947,
+          "train_line_error": 0.07831715862566072,
+          "validation_line_error": 0.0774730639045613
+        },
+        {
+          "width_mm": 40,
+          "factor": 0.09541518638079605,
+          "train_line_error": 0.06730641669847853,
+          "validation_line_error": 0.06652139569440463
+        },
+        {
+          "width_mm": 60,
+          "factor": 0.09675295813423687,
+          "train_line_error": 0.05205832449784786,
+          "validation_line_error": 0.051490371342434865
+        },
+        {
+          "width_mm": 80,
+          "factor": 0.1022147350238303,
+          "train_line_error": 0.04870890489341377,
+          "validation_line_error": 0.04810269851041749
+        },
+        {
+          "width_mm": 100,
+          "factor": 0.11262740127167556,
+          "train_line_error": 0.0465361959510992,
+          "validation_line_error": 0.046949256633809465
+        },
+        {
+          "width_mm": 130,
+          "factor": 0.13692800096569313,
+          "train_line_error": 0.04088290931734306,
+          "validation_line_error": 0.04217946011643
+        },
+        {
+          "width_mm": 160,
+          "factor": 0.17024283613208152,
+          "train_line_error": 0.03628233568722825,
+          "validation_line_error": 0.0374416733765953
+        },
+        {
+          "width_mm": 200,
+          "factor": 0.22717629702936187,
+          "train_line_error": 0.03394495447228794,
+          "validation_line_error": 0.0343820369580159
+        },
+        {
+          "width_mm": 250,
+          "factor": 0.31733500065176157,
+          "train_line_error": 0.0344798984671324,
+          "validation_line_error": 0.034142436258926816
+        },
+        {
+          "width_mm": 300,
+          "factor": 0.4280832379855333,
+          "train_line_error": 0.03600045216849006,
+          "validation_line_error": 0.03521298353711788
+        }
+      ]
+    },
+    "none": {
+      "train_line_error": 0.3351976373528292,
+      "validation_line_error": 0.33890942985880235
+    }
+  },
+  "test_phantoms": [
+    {
+      "diameter_mm": 168.28692975897064,
+      "rods": [
+        "bone",
+        "bone",
+        "lung",
+        "bone",
+        "fat"
+      ],
+      "noise_of_true_scatter_rms_hu": 5.525522232055664,
+      "highest_scatter_to_primary": 1.8287133035110512,
+      "errors": {
+        "none": {
+          "rms_hu": 222.7647705078125,
+          "mean_hu": -127.87171936035156,
+          "percentile_99_hu": 664.3699951171875,
+          "largest_voxel_hu": 697.0881958007812,
+          "mean_error_hu_by_material": {
+            "bone": -618.0339558919271,
+            "lung": 103.15469360351562,
+            "fat": -47.531532287597656,
+            "water": -63.4604606628418
+          },
+          "scatter_estimate_over_truth": 0.0
+        },
+        "constant": {
+          "rms_hu": 45.193599700927734,
+          "mean_hu": -23.613067626953125,
+          "percentile_99_hu": 139.84605407714844,
+          "largest_voxel_hu": 149.5484619140625,
+          "mean_error_hu_by_material": {
+            "bone": -130.1006342569987,
+            "lung": 18.84003448486328,
+            "fat": -7.469883918762207,
+            "water": -10.183223724365234
+          },
+          "scatter_estimate_over_truth": 0.8837684509546789
+        },
+        "kernel": {
+          "rms_hu": 22.917747497558594,
+          "mean_hu": -12.669720649719238,
+          "percentile_99_hu": 75.4631118774414,
+          "largest_voxel_hu": 85.6678466796875,
+          "mean_error_hu_by_material": {
+            "bone": -59.76063537597656,
+            "lung": 5.510525703430176,
+            "fat": -5.8569183349609375,
+            "water": -7.003077507019043
+          },
+          "scatter_estimate_over_truth": 0.8815690149280819
+        }
+      }
+    },
+    {
+      "diameter_mm": 182.59603377301627,
+      "rods": [
+        "bone",
+        "fat",
+        "fat",
+        "fat",
+        "lung"
+      ],
+      "noise_of_true_scatter_rms_hu": 1.7787806987762451,
+      "highest_scatter_to_primary": 0.7995783884831325,
+      "errors": {
+        "none": {
+          "rms_hu": 113.2245864868164,
+          "mean_hu": -93.2807388305664,
+          "percentile_99_hu": 202.4589080810547,
+          "largest_voxel_hu": 568.4721069335938,
+          "mean_error_hu_by_material": {
+            "bone": -515.8245849609375,
+            "fat": -74.58265177408855,
+            "lung": 44.1297607421875,
+            "water": -98.22306823730469
+          },
+          "scatter_estimate_over_truth": 0.0
+        },
+        "constant": {
+          "rms_hu": 42.659908294677734,
+          "mean_hu": -33.998836517333984,
+          "percentile_99_hu": 85.40652465820312,
+          "largest_voxel_hu": 231.749267578125,
+          "mean_error_hu_by_material": {
+            "bone": -203.00054931640625,
+            "fat": -27.159217198689777,
+            "lung": 19.751022338867188,
+            "water": -35.860294342041016
+          },
+          "scatter_estimate_over_truth": 0.7097511537896231
+        },
+        "kernel": {
+          "rms_hu": 21.909420013427734,
+          "mean_hu": -17.736051559448242,
+          "percentile_99_hu": 41.74767303466797,
+          "largest_voxel_hu": 125.6884765625,
+          "mean_error_hu_by_material": {
+            "bone": -110.78072357177734,
+            "fat": -16.376891136169434,
+            "lung": 13.082438468933105,
+            "water": -18.690898895263672
+          },
+          "scatter_estimate_over_truth": 0.8207493317022234
+        }
+      }
+    },
+    {
+      "diameter_mm": 193.49605527639346,
+      "rods": [
+        "bone",
+        "lung",
+        "lung",
+        "bone",
+        "lung"
+      ],
+      "noise_of_true_scatter_rms_hu": 3.674527168273926,
+      "highest_scatter_to_primary": 2.5213447704607463,
+      "errors": {
+        "none": {
+          "rms_hu": 181.39437866210938,
+          "mean_hu": -113.75135803222656,
+          "percentile_99_hu": 737.1264038085938,
+          "largest_voxel_hu": 786.1661376953125,
+          "mean_error_hu_by_material": {
+            "bone": -616.0006561279297,
+            "lung": 90.55982462565105,
+            "water": -94.88643646240234
+          },
+          "scatter_estimate_over_truth": 0.0
+        },
+        "constant": {
+          "rms_hu": 49.501182556152344,
+          "mean_hu": -28.463764190673828,
+          "percentile_99_hu": 204.89686584472656,
+          "largest_voxel_hu": 225.2862548828125,
+          "mean_error_hu_by_material": {
+            "bone": -174.71075439453125,
+            "lung": 27.975260416666668,
+            "water": -23.04936981201172
+          },
+          "scatter_estimate_over_truth": 0.8102828430347412
+        },
+        "kernel": {
+          "rms_hu": 22.563352584838867,
+          "mean_hu": -14.123749732971191,
+          "percentile_99_hu": 86.14574432373047,
+          "largest_voxel_hu": 98.8089599609375,
+          "mean_error_hu_by_material": {
+            "bone": -78.84603118896484,
+            "lung": 10.772994836171469,
+            "water": -12.00082778930664
+          },
+          "scatter_estimate_over_truth": 0.8587570700024079
+        }
+      }
+    },
+    {
+      "diameter_mm": 208.87569829281156,
+      "rods": [
+        "bone",
+        "fat"
+      ],
+      "noise_of_true_scatter_rms_hu": 4.665683269500732,
+      "highest_scatter_to_primary": 1.58525939008402,
+      "errors": {
+        "none": {
+          "rms_hu": 168.37879943847656,
+          "mean_hu": -122.24089813232422,
+          "percentile_99_hu": 812.6581420898438,
+          "largest_voxel_hu": 865.2984619140625,
+          "mean_error_hu_by_material": {
+            "bone": -810.8187255859375,
+            "fat": -127.69940948486328,
+            "water": -103.24879455566406
+          },
+          "scatter_estimate_over_truth": 0.0
+        },
+        "constant": {
+          "rms_hu": 31.849111557006836,
+          "mean_hu": -22.829147338867188,
+          "percentile_99_hu": 156.91372680664062,
+          "largest_voxel_hu": 167.833984375,
+          "mean_error_hu_by_material": {
+            "bone": -160.00436401367188,
+            "fat": -19.140308380126953,
+            "water": -19.50033950805664
+          },
+          "scatter_estimate_over_truth": 0.8438947112183564
+        },
+        "kernel": {
+          "rms_hu": 14.212712287902832,
+          "mean_hu": -9.659246444702148,
+          "percentile_99_hu": 42.68620300292969,
+          "largest_voxel_hu": 69.1102294921875,
+          "mean_error_hu_by_material": {
+            "bone": -32.3406867980957,
+            "fat": -2.3390421867370605,
+            "water": -9.523628234863281
+          },
+          "scatter_estimate_over_truth": 0.8726508212639034
+        }
+      }
+    },
+    {
+      "diameter_mm": 238.50451587931997,
+      "rods": [
+        "bone",
+        "lung"
+      ],
+      "noise_of_true_scatter_rms_hu": 5.98220682144165,
+      "highest_scatter_to_primary": 2.4046882041225,
+      "errors": {
+        "none": {
+          "rms_hu": 183.3570556640625,
+          "mean_hu": -133.2055206298828,
+          "percentile_99_hu": 901.2153930664062,
+          "largest_voxel_hu": 988.704833984375,
+          "mean_error_hu_by_material": {
+            "bone": -913.6747436523438,
+            "lung": 114.43303680419922,
+            "water": -120.83216094970703
+          },
+          "scatter_estimate_over_truth": 0.0
+        },
+        "constant": {
+          "rms_hu": 12.791990280151367,
+          "mean_hu": -1.6250795125961304,
+          "percentile_99_hu": 42.29909133911133,
+          "largest_voxel_hu": 66.257080078125,
+          "mean_error_hu_by_material": {
+            "bone": 33.956787109375,
+            "lung": 5.535332679748535,
+            "water": -2.5574450492858887
+          },
+          "scatter_estimate_over_truth": 0.9540059542884428
+        },
+        "kernel": {
+          "rms_hu": 24.10658073425293,
+          "mean_hu": 1.080980896949768,
+          "percentile_99_hu": 76.25465393066406,
+          "largest_voxel_hu": 150.0999755859375,
+          "mean_error_hu_by_material": {
+            "bone": 70.915283203125,
+            "lung": 6.392995834350586,
+            "water": -0.6502363681793213
+          },
+          "scatter_estimate_over_truth": 0.917452537918546
+        }
+      }
+    }
+  ],
+  "summary": {
+    "none": {
+      "rms_hu_mean_of_phantoms": 173.82391815185548,
+      "rms_hu_standard_deviation": 39.51369360279972,
+      "rms_hu_lowest_and_highest": [
+        113.2245864868164,
+        222.7647705078125
+      ],
+      "largest_voxel_hu": 988.704833984375,
+      "mean_error_hu_by_material": {
+        "bone": -694.8705332438151,
+        "fat": -83.27119784884984,
+        "lung": 88.06932894388835,
+        "water": -96.13018417358398
+      }
+    },
+    "constant": {
+      "rms_hu_mean_of_phantoms": 36.3991584777832,
+      "rms_hu_standard_deviation": 14.715667984666887,
+      "rms_hu_lowest_and_highest": [
+        12.791990280151367,
+        49.501182556152344
+      ],
+      "largest_voxel_hu": 231.749267578125,
+      "mean_error_hu_by_material": {
+        "bone": -126.7719029744466,
+        "fat": -17.923136499192978,
+        "lung": 18.02541248003642,
+        "water": -18.2301344871521
+      }
+    },
+    "kernel": {
+      "rms_hu_mean_of_phantoms": 21.141962623596193,
+      "rms_hu_standard_deviation": 3.954940674095587,
+      "rms_hu_lowest_and_highest": [
+        14.212712287902832,
+        24.10658073425293
+      ],
+      "largest_voxel_hu": 150.0999755859375,
+      "mean_error_hu_by_material": {
+        "bone": -42.16255874633789,
+        "fat": -8.190950552622477,
+        "lung": 8.939738710721334,
+        "water": -9.573733758926391
+      }
+    }
+  },
+  "differences": {
+    "none_minus_constant": {
+      "each_phantom_hu": [
+        177.57117080688477,
+        70.56467819213867,
+        131.89319610595703,
+        136.52968788146973,
+        170.56506538391113
+      ],
+      "mean_hu": 137.42475967407228,
+      "standard_error_hu": 18.98905478713883,
+      "interval_95_hu": [
+        84.70269145798795,
+        190.1468278901566
+      ]
+    },
+    "constant_minus_kernel": {
+      "each_phantom_hu": [
+        22.27585220336914,
+        20.75048828125,
+        26.937829971313477,
+        17.636399269104004,
+        -11.314590454101562
+      ],
+      "mean_hu": 15.257195854187012,
+      "standard_error_hu": 6.8102696294575065,
+      "interval_95_hu": [
+        -3.6511439235974716,
+        34.165535631971494
+      ]
+    }
+  },
+  "scatter_level_by_size": [
+    {
+      "group": "train",
+      "diameter_mm": 160.89467406837718,
+      "true_scatter_percent_of_open_beam": 1.4273982088786923,
+      "constant_over_truth": 0.6887458792939732,
+      "kernel_over_truth": 0.8095367631143543,
+      "rms_line_error": {
+        "constant": 0.05484462853622,
+        "kernel": 0.03797818254980892
+      }
+    },
+    {
+      "group": "validation",
+      "diameter_mm": 165.3474761782196,
+      "true_scatter_percent_of_open_beam": 1.3193494219786497,
+      "constant_over_truth": 0.7451510707469781,
+      "kernel_over_truth": 0.8551239810901872,
+      "rms_line_error": {
+        "constant": 0.052906630737944466,
+        "kernel": 0.03412554787891779
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 168.26392401342565,
+      "true_scatter_percent_of_open_beam": 1.185219056107937,
+      "constant_over_truth": 0.8294792674910095,
+      "kernel_over_truth": 0.8930101963180975,
+      "rms_line_error": {
+        "constant": 0.03825107038076057,
+        "kernel": 0.030850013253564436
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 172.2419027270005,
+      "true_scatter_percent_of_open_beam": 1.4043192860728082,
+      "constant_over_truth": 0.7000648956592247,
+      "kernel_over_truth": 0.8395865002547299,
+      "rms_line_error": {
+        "constant": 0.06066059868534974,
+        "kernel": 0.037571296047272405
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 179.3731202859609,
+      "true_scatter_percent_of_open_beam": 1.0978849938933126,
+      "constant_over_truth": 0.8954623115764454,
+      "kernel_over_truth": 0.9557331417125611,
+      "rms_line_error": {
+        "constant": 0.034179907740325755,
+        "kernel": 0.0233619612191072
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 182.59692110572166,
+      "true_scatter_percent_of_open_beam": 1.2498094313595982,
+      "constant_over_truth": 0.7866116303885798,
+      "kernel_over_truth": 0.9338530436804705,
+      "rms_line_error": {
+        "constant": 0.07152412475803115,
+        "kernel": 0.02766701821790686
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 186.48854728210432,
+      "true_scatter_percent_of_open_beam": 1.1924628545671203,
+      "constant_over_truth": 0.8244404684904678,
+      "kernel_over_truth": 0.9030342312676511,
+      "rms_line_error": {
+        "constant": 0.045870295566765446,
+        "kernel": 0.03411809198516856
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 193.8301817073314,
+      "true_scatter_percent_of_open_beam": 1.1700171456821027,
+      "constant_over_truth": 0.8402566048753551,
+      "kernel_over_truth": 0.924317435255194,
+      "rms_line_error": {
+        "constant": 0.04458873970779061,
+        "kernel": 0.03220555225534336
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 195.41954694481345,
+      "true_scatter_percent_of_open_beam": 1.2091227941133582,
+      "constant_over_truth": 0.8130808874525509,
+      "kernel_over_truth": 0.9395298802115767,
+      "rms_line_error": {
+        "constant": 0.05819474877484248,
+        "kernel": 0.028117263156472026
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 203.49457585826244,
+      "true_scatter_percent_of_open_beam": 1.1208417778684228,
+      "constant_over_truth": 0.877121690044825,
+      "kernel_over_truth": 0.9557163590915349,
+      "rms_line_error": {
+        "constant": 0.04285598793645393,
+        "kernel": 0.02843064112279384
+      }
+    },
+    {
+      "group": "validation",
+      "diameter_mm": 206.8253021961861,
+      "true_scatter_percent_of_open_beam": 1.0733196953460755,
+      "constant_over_truth": 0.9159569499559095,
+      "kernel_over_truth": 0.9833287365508205,
+      "rms_line_error": {
+        "constant": 0.03214194697537571,
+        "kernel": 0.025920693930474057
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 207.77141269513618,
+      "true_scatter_percent_of_open_beam": 1.0587437762826477,
+      "constant_over_truth": 0.9285670966856668,
+      "kernel_over_truth": 0.9927755055664934,
+      "rms_line_error": {
+        "constant": 0.029390246767859125,
+        "kernel": 0.023438356869134615
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 214.05716436251618,
+      "true_scatter_percent_of_open_beam": 1.0002972690112766,
+      "constant_over_truth": 0.9828224718123413,
+      "kernel_over_truth": 1.017212012103158,
+      "rms_line_error": {
+        "constant": 0.046364150949062516,
+        "kernel": 0.032702309056290076
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 218.8719101003933,
+      "true_scatter_percent_of_open_beam": 1.1807990181076615,
+      "constant_over_truth": 0.8325842242419278,
+      "kernel_over_truth": 0.9585571487186443,
+      "rms_line_error": {
+        "constant": 0.05705949698318002,
+        "kernel": 0.02977810339428875
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 221.40880118368375,
+      "true_scatter_percent_of_open_beam": 0.9781775331340121,
+      "constant_over_truth": 1.0050472446724135,
+      "kernel_over_truth": 1.0488119651200871,
+      "rms_line_error": {
+        "constant": 0.04659646145876008,
+        "kernel": 0.04311564673931818
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 225.07636217591823,
+      "true_scatter_percent_of_open_beam": 0.9646662112630489,
+      "constant_over_truth": 1.0191241519588354,
+      "kernel_over_truth": 1.0469056151633904,
+      "rms_line_error": {
+        "constant": 0.05757051885347866,
+        "kernel": 0.040212422355986134
+      }
+    },
+    {
+      "group": "validation",
+      "diameter_mm": 227.2557895090874,
+      "true_scatter_percent_of_open_beam": 0.9698882225089729,
+      "constant_over_truth": 1.0136370477142298,
+      "kernel_over_truth": 1.0421322490387015,
+      "rms_line_error": {
+        "constant": 0.054424605564614585,
+        "kernel": 0.04075147198827321
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 231.8286752779,
+      "true_scatter_percent_of_open_beam": 0.9437751544717956,
+      "constant_over_truth": 1.0416831062129612,
+      "kernel_over_truth": 1.0655147210443143,
+      "rms_line_error": {
+        "constant": 0.06796052381159375,
+        "kernel": 0.05333034311812614
+      }
+    },
+    {
+      "group": "train",
+      "diameter_mm": 239.95996548970749,
+      "true_scatter_percent_of_open_beam": 0.9948830140282696,
+      "constant_over_truth": 0.9881710920927053,
+      "kernel_over_truth": 1.0334787934377443,
+      "rms_line_error": {
+        "constant": 0.038876565525773725,
+        "kernel": 0.03576480415238125
+      }
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,85 @@
+{
+  "label": "SIMULATED - tool check only, not a research result",
+  "machine": {
+    "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+    "cpus": 2,
+    "python": "3.13.18"
+  },
+  "versions": {
+    "opengate": "10.1.2",
+    "opengate-core": "10.1.2",
+    "itk": "5.4.8",
+    "itk-rtk": "3.0.0",
+    "spekpy": "2.5.4",
+    "xraydb": "4.6.2",
+    "numpy": "2.5.3"
+  },
+  "field_of_view_radius_mm": 132.16372009101795,
+  "spectrum": {
+    "mean_energy_kev": 64.41250282054072,
+    "hvl1_mm_al": 7.965760666080829
+  },
+  "rtk": {
+    "projections": 360,
+    "detector_pixels": [
+      200,
+      150
+    ],
+    "voxels": [
+      256,
+      32,
+      256
+    ],
+    "project_s": 0.3,
+    "fdk_s": 3.7,
+    "true_mu_per_mm": 0.02,
+    "centre_mu": 0.019998934119939804,
+    "edge_mu": 0.02000286616384983,
+    "centre_error_percent": -0.005328655242919922,
+    "edge_error_percent": 0.014328956604003906
+  },
+  "gate": [
+    {
+      "cylinder_diameter_mm": 200.0,
+      "workers": 1,
+      "unscattered_over_beer_lambert": 1.011573314666748,
+      "unscattered_over_beer_lambert_1sigma": 0.04393993318080902,
+      "photons": 1000000,
+      "wall_s": 8.3,
+      "simulation_s": 6.5,
+      "photons_per_s": 154842,
+      "centre_unscattered": 530,
+      "centre_scattered": 377,
+      "spr_counts": 0.7113207578659058,
+      "spr_counts_1sigma": 0.047924820333719254,
+      "spr_energy": 0.6088714003562927,
+      "scatter_detected_per_emitted": 0.013058999553322792
+    },
+    {
+      "cylinder_diameter_mm": 200.0,
+      "workers": 2,
+      "unscattered_over_beer_lambert": 0.9915326833724976,
+      "unscattered_over_beer_lambert_1sigma": 0.03076091594994068,
+      "photons": 2000000,
+      "wall_s": 9.4,
+      "simulation_s": 7.4,
+      "photons_per_s": 268936,
+      "centre_unscattered": 1039,
+      "centre_scattered": 794,
+      "spr_counts": 0.7641963362693787,
+      "spr_counts_1sigma": 0.03602202609181404,
+      "spr_energy": 0.6368921995162964,
+      "scatter_detected_per_emitted": 0.012893499806523323
+    }
+  ],
+  "time_budget": {
+    "Stage 2 narrow beam: 7 NIST energies (30-150 keV), 1e6 photons each": 0.01,
+    "Stage 3 reference: 1 phantom, 36 angles, 1e7 photons each": 0.37,
+    "Stages 3-5 phantom set: 24 phantoms, 16 angles, 3e6 each": 1.19,
+    "Stage 6 repeats: 5 test phantoms, 4 more seeds, 16 angles, 3e6 each": 0.99,
+    "total_hours": 2.56,
+    "stage2_statistical_error_percent_at_20_percent_transmission": 0.12,
+    "scatter_noise_percent_per_1cm_pixel_at_3e6": 17.6,
+    "same_after_25mm_gaussian_smoothing_percent": 2.0
+  }
+}

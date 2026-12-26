@@ -1,0 +1,998 @@
+{
+ "unlike_small": {
+  "body": {
+   "material": "water",
+   "radius": 60.0,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 10.0,
+    "x": 30.0,
+    "z": 0.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 10.0,
+    "x": -30.0,
+    "z": 0.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "unlike_large": {
+  "body": {
+   "material": "water",
+   "radius": 130.0,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 16.0,
+    "x": 70.0,
+    "z": 0.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 16.0,
+    "x": -35.0,
+    "z": 60.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 16.0,
+    "x": -35.0,
+    "z": -60.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "unlike_shifted": {
+  "body": {
+   "material": "water",
+   "radius": 90.0,
+   "x": 30.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 14.0,
+    "x": 30.0,
+    "z": 50.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 14.0,
+    "x": -15.0,
+    "z": -25.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 14.0,
+    "x": 75.0,
+    "z": -25.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "unlike_skull": {
+  "body": {
+   "material": "water",
+   "radius": 90.0,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 84.0,
+    "x": 0.0,
+    "z": 0.0,
+    "half_length": 100.0,
+    "inner_radius": 78.0
+   },
+   {
+    "material": "fat",
+    "radius": 14.0,
+    "x": 35.0,
+    "z": 0.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 14.0,
+    "x": -35.0,
+    "z": 0.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "unlike_chest": {
+  "body": {
+   "material": "water",
+   "radius": 120.0,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "lung",
+    "radius": 42.0,
+    "x": 55.0,
+    "z": 0.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 42.0,
+    "x": -55.0,
+    "z": 0.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 15.0,
+    "x": 0.0,
+    "z": -80.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 12.0,
+    "x": 0.0,
+    "z": 80.0,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "test00_run2": {
+  "body": {
+   "material": "water",
+   "radius": 84.14346487948532,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 16.971842237113265,
+    "x": -34.44056489705947,
+    "z": 5.6688473532793555,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 17.799728846348874,
+    "x": 25.15490049761408,
+    "z": -23.10067779016252,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 12.78462723730322,
+    "x": -13.127798623962436,
+    "z": -53.221403644538796,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 14.35065182795319,
+    "x": 15.460157702134481,
+    "z": 24.62950177975942,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 9.795266919119518,
+    "x": 52.37428764306659,
+    "z": 27.549208460459358,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "test01_run2": {
+  "body": {
+   "material": "water",
+   "radius": 91.29801688650814,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 8.288135977922673,
+    "x": -16.887534590031226,
+    "z": 61.102671677312394,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 11.437384639885694,
+    "x": -29.475658562947874,
+    "z": -44.962700156734,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 10.002960305425706,
+    "x": 13.64469329585196,
+    "z": -65.85571120294449,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 12.568342880079033,
+    "x": 57.2988661638114,
+    "z": 38.2522951090342,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 19.92687571320669,
+    "x": -21.46255429829327,
+    "z": 21.77521373161051,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "test02_run2": {
+  "body": {
+   "material": "water",
+   "radius": 96.74802763819673,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 13.831195741116058,
+    "x": 46.99510039305286,
+    "z": 60.28458482345955,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 18.701861170798644,
+    "x": 3.7681935474774564,
+    "z": 43.6376695267421,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 8.362261631113874,
+    "x": -59.61640179648785,
+    "z": 9.978645024731916,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 17.08557950402262,
+    "x": -36.912007142458975,
+    "z": -26.412994548834217,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 11.04755054965016,
+    "x": 49.59875540021187,
+    "z": 10.718349105542353,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "test03_run2": {
+  "body": {
+   "material": "water",
+   "radius": 104.43784914640578,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 15.952184823428768,
+    "x": -8.72968407667174,
+    "z": -46.14761808311355,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 16.88157499955516,
+    "x": 26.075635781301724,
+    "z": -27.924993464114145,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "test04_run2": {
+  "body": {
+   "material": "water",
+   "radius": 119.25225793965998,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 16.271759670347947,
+    "x": 60.727011969188226,
+    "z": 9.87179117047347,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 14.753810851620212,
+    "x": -25.76952546021932,
+    "z": -12.272329416137985,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "extra00_run2": {
+  "body": {
+   "material": "water",
+   "radius": 80.06404368324614,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 8.990247387303642,
+    "x": -44.226263471434436,
+    "z": 14.756346197579665,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 16.465140121103946,
+    "x": -23.135858366868177,
+    "z": -22.074590481435933,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "extra01_run2": {
+  "body": {
+   "material": "water",
+   "radius": 92.48721874413158,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 8.107288208978375,
+    "x": 39.14793605935914,
+    "z": -29.60159864603587,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 8.347139243146428,
+    "x": -2.3372996557141,
+    "z": -77.56645676367599,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "extra02_run2": {
+  "body": {
+   "material": "water",
+   "radius": 101.78842976571826,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 15.045671931132137,
+    "x": 58.199416434521396,
+    "z": -37.409126825707396,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 8.494199532763314,
+    "x": 27.673004729882702,
+    "z": -5.313159900437943,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 12.306249388071542,
+    "x": -18.729576392110598,
+    "z": -24.75256608082709,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 10.047877915536848,
+    "x": -9.034963492033347,
+    "z": 25.809860597900368,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "extra03_run2": {
+  "body": {
+   "material": "water",
+   "radius": 105.76163988910093,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 16.84539675052315,
+    "x": -19.87864328561897,
+    "z": -44.78094687563291,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 19.35750650651292,
+    "x": 35.887174991103066,
+    "z": 59.86447980524722,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 18.260620470955583,
+    "x": -53.165334771424455,
+    "z": 32.29084456263519,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 14.187284888082345,
+    "x": -30.453777702695422,
+    "z": 68.46171379854265,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "extra04_run2": {
+  "body": {
+   "material": "water",
+   "radius": 112.19585027775415,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 10.65826288777016,
+    "x": -79.26304854033843,
+    "z": 2.6144019017421662,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 15.073495096462743,
+    "x": -51.84913810661198,
+    "z": 55.05490263994302,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 11.10893790664946,
+    "x": -47.22704327260836,
+    "z": -63.68796804252269,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 15.15123917578218,
+    "x": 47.78630004729552,
+    "z": -12.584622753660415,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 16.99562838457174,
+    "x": -2.7097633268475554,
+    "z": 80.49470662131304,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "test00_run3": {
+  "body": {
+   "material": "water",
+   "radius": 84.14346487948532,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 16.971842237113265,
+    "x": -34.44056489705947,
+    "z": 5.6688473532793555,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 17.799728846348874,
+    "x": 25.15490049761408,
+    "z": -23.10067779016252,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 12.78462723730322,
+    "x": -13.127798623962436,
+    "z": -53.221403644538796,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 14.35065182795319,
+    "x": 15.460157702134481,
+    "z": 24.62950177975942,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 9.795266919119518,
+    "x": 52.37428764306659,
+    "z": 27.549208460459358,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "test01_run3": {
+  "body": {
+   "material": "water",
+   "radius": 91.29801688650814,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 8.288135977922673,
+    "x": -16.887534590031226,
+    "z": 61.102671677312394,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 11.437384639885694,
+    "x": -29.475658562947874,
+    "z": -44.962700156734,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 10.002960305425706,
+    "x": 13.64469329585196,
+    "z": -65.85571120294449,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 12.568342880079033,
+    "x": 57.2988661638114,
+    "z": 38.2522951090342,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 19.92687571320669,
+    "x": -21.46255429829327,
+    "z": 21.77521373161051,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "test02_run3": {
+  "body": {
+   "material": "water",
+   "radius": 96.74802763819673,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 13.831195741116058,
+    "x": 46.99510039305286,
+    "z": 60.28458482345955,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 18.701861170798644,
+    "x": 3.7681935474774564,
+    "z": 43.6376695267421,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 8.362261631113874,
+    "x": -59.61640179648785,
+    "z": 9.978645024731916,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 17.08557950402262,
+    "x": -36.912007142458975,
+    "z": -26.412994548834217,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 11.04755054965016,
+    "x": 49.59875540021187,
+    "z": 10.718349105542353,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "test03_run3": {
+  "body": {
+   "material": "water",
+   "radius": 104.43784914640578,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 15.952184823428768,
+    "x": -8.72968407667174,
+    "z": -46.14761808311355,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 16.88157499955516,
+    "x": 26.075635781301724,
+    "z": -27.924993464114145,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "test04_run3": {
+  "body": {
+   "material": "water",
+   "radius": 119.25225793965998,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 16.271759670347947,
+    "x": 60.727011969188226,
+    "z": 9.87179117047347,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 14.753810851620212,
+    "x": -25.76952546021932,
+    "z": -12.272329416137985,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "extra00_run3": {
+  "body": {
+   "material": "water",
+   "radius": 80.06404368324614,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 8.990247387303642,
+    "x": -44.226263471434436,
+    "z": 14.756346197579665,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 16.465140121103946,
+    "x": -23.135858366868177,
+    "z": -22.074590481435933,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "extra01_run3": {
+  "body": {
+   "material": "water",
+   "radius": 92.48721874413158,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 8.107288208978375,
+    "x": 39.14793605935914,
+    "z": -29.60159864603587,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 8.347139243146428,
+    "x": -2.3372996557141,
+    "z": -77.56645676367599,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "extra02_run3": {
+  "body": {
+   "material": "water",
+   "radius": 101.78842976571826,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 15.045671931132137,
+    "x": 58.199416434521396,
+    "z": -37.409126825707396,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 8.494199532763314,
+    "x": 27.673004729882702,
+    "z": -5.313159900437943,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 12.306249388071542,
+    "x": -18.729576392110598,
+    "z": -24.75256608082709,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 10.047877915536848,
+    "x": -9.034963492033347,
+    "z": 25.809860597900368,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "extra03_run3": {
+  "body": {
+   "material": "water",
+   "radius": 105.76163988910093,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 16.84539675052315,
+    "x": -19.87864328561897,
+    "z": -44.78094687563291,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 19.35750650651292,
+    "x": 35.887174991103066,
+    "z": 59.86447980524722,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 18.260620470955583,
+    "x": -53.165334771424455,
+    "z": 32.29084456263519,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 14.187284888082345,
+    "x": -30.453777702695422,
+    "z": 68.46171379854265,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ },
+ "extra04_run3": {
+  "body": {
+   "material": "water",
+   "radius": 112.19585027775415,
+   "x": 0.0,
+   "z": 0.0,
+   "half_length": 100.0,
+   "inner_radius": 0.0
+  },
+  "inserts": [
+   {
+    "material": "bone",
+    "radius": 10.65826288777016,
+    "x": -79.26304854033843,
+    "z": 2.6144019017421662,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "bone",
+    "radius": 15.073495096462743,
+    "x": -51.84913810661198,
+    "z": 55.05490263994302,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "lung",
+    "radius": 11.10893790664946,
+    "x": -47.22704327260836,
+    "z": -63.68796804252269,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 15.15123917578218,
+    "x": 47.78630004729552,
+    "z": -12.584622753660415,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   },
+   {
+    "material": "fat",
+    "radius": 16.99562838457174,
+    "x": -2.7097633268475554,
+    "z": 80.49470662131304,
+    "half_length": 100.0,
+    "inner_radius": 0.0
+   }
+  ]
+ }
+}

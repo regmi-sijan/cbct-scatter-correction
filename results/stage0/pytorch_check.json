@@ -1,0 +1,12 @@
+{
+  "label": "SIMULATED - tool check only, not a research result",
+  "torch": "2.16.0+cu132",
+  "python": "3.13.18",
+  "cpus": 2,
+  "gpu_used": false,
+  "steps": 300,
+  "train_s": 2.6,
+  "test_error_before": 0.05651307478547096,
+  "test_error_after": 0.0010785199701786041,
+  "error_if_it_always_guessed_zero": 0.04475545138120651
+}
